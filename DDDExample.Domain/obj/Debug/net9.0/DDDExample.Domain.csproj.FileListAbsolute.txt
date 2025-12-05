@@ -1,0 +1,61 @@
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.deps.json
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.dll
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.pdb
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.AssemblyInfoInputs.cache
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.AssemblyInfo.cs
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.sourcelink.json
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.dll
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\obj\Debug\net9.0\refint\DDDExample.Domain.dll
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.pdb
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\obj\Debug\net9.0\ref\DDDExample.Domain.dll
+C:\Users\Isaias\Downloads\Trabajo de Isaias\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.csproj.AssemblyReference.cache
+C:\Users\Eyleen\Downloads\TrabajoIsaias-master\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.deps.json
+C:\Users\Eyleen\Downloads\TrabajoIsaias-master\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.dll
+C:\Users\Eyleen\Downloads\TrabajoIsaias-master\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.pdb
+C:\Users\Eyleen\Downloads\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.csproj.AssemblyReference.cache
+C:\Users\Eyleen\Downloads\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eyleen\Downloads\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.AssemblyInfoInputs.cache
+C:\Users\Eyleen\Downloads\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.AssemblyInfo.cs
+C:\Users\Eyleen\Downloads\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Eyleen\Downloads\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.dll
+C:\Users\Eyleen\Downloads\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\refint\DDDExample.Domain.dll
+C:\Users\Eyleen\Downloads\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.pdb
+C:\Users\Eyleen\Downloads\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\ref\DDDExample.Domain.dll
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\TrabajoIsaias-master\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.deps.json
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\TrabajoIsaias-master\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.dll
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\TrabajoIsaias-master\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.pdb
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.csproj.AssemblyReference.cache
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.AssemblyInfoInputs.cache
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.AssemblyInfo.cs
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.dll
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\refint\DDDExample.Domain.dll
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.pdb
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\TrabajoIsaias-master\DDDExample.Domain\obj\Debug\net9.0\ref\DDDExample.Domain.dll
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\Trabajo-master\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.deps.json
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\Trabajo-master\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.dll
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\Trabajo-master\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.pdb
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.csproj.AssemblyReference.cache
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.AssemblyInfoInputs.cache
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.AssemblyInfo.cs
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.dll
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\refint\DDDExample.Domain.dll
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.pdb
+C:\Users\Eyleen\Desktop\guardar cual quier cosa\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\ref\DDDExample.Domain.dll
+C:\Users\Isaias\Downloads\agnelica\productooo\Trabajo-master\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.deps.json
+C:\Users\Isaias\Downloads\agnelica\productooo\Trabajo-master\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.dll
+C:\Users\Isaias\Downloads\agnelica\productooo\Trabajo-master\DDDExample.Domain\bin\Debug\net9.0\DDDExample.Domain.pdb
+C:\Users\Isaias\Downloads\agnelica\productooo\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.csproj.AssemblyReference.cache
+C:\Users\Isaias\Downloads\agnelica\productooo\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isaias\Downloads\agnelica\productooo\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.AssemblyInfoInputs.cache
+C:\Users\Isaias\Downloads\agnelica\productooo\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.AssemblyInfo.cs
+C:\Users\Isaias\Downloads\agnelica\productooo\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Isaias\Downloads\agnelica\productooo\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.dll
+C:\Users\Isaias\Downloads\agnelica\productooo\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\refint\DDDExample.Domain.dll
+C:\Users\Isaias\Downloads\agnelica\productooo\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\DDDExample.Domain.pdb
+C:\Users\Isaias\Downloads\agnelica\productooo\Trabajo-master\DDDExample.Domain\obj\Debug\net9.0\ref\DDDExample.Domain.dll

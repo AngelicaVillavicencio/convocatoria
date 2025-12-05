@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Isaias\\Downloads\\agnelica\\productooo\\Trabajo-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{988DCB15-CF1B-401D-A84A-15D0D1561827}|DDDExample.API\\DDDExample.API.csproj|c:\\users\\isaias\\downloads\\agnelica\\productooo\\trabajo-master\\dddexample.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{988DCB15-CF1B-401D-A84A-15D0D1561827}|DDDExample.API\\DDDExample.API.csproj|solutionrelative:dddexample.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A9DBEF3-A876-4235-927F-DAA713CB740C}|DDDExample.Domain\\DDDExample.Domain.csproj|c:\\users\\isaias\\downloads\\agnelica\\productooo\\trabajo-master\\dddexample.domain\\dddexample.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9A9DBEF3-A876-4235-927F-DAA713CB740C}|DDDExample.Domain\\DDDExample.Domain.csproj|solutionrelative:dddexample.domain\\dddexample.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Isaias\\Downloads\\agnelica\\productooo\\Trabajo-master\\DDDExample.API\\Dockerfile",
+              "RelativeDocumentMoniker": "DDDExample.API\\Dockerfile",
+              "ToolTip": "C:\\Users\\Isaias\\Downloads\\agnelica\\productooo\\Trabajo-master\\DDDExample.API\\Dockerfile",
+              "RelativeToolTip": "DDDExample.API\\Dockerfile",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-30T23:18:34.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DDDExample.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\Isaias\\Downloads\\agnelica\\productooo\\Trabajo-master\\DDDExample.Domain\\DDDExample.Domain.csproj",
+              "RelativeDocumentMoniker": "DDDExample.Domain\\DDDExample.Domain.csproj",
+              "ToolTip": "C:\\Users\\Isaias\\Downloads\\agnelica\\productooo\\Trabajo-master\\DDDExample.Domain\\DDDExample.Domain.csproj",
+              "RelativeToolTip": "DDDExample.Domain\\DDDExample.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T23:18:27.77Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
